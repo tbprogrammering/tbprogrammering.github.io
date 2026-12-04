@@ -21,7 +21,7 @@ const formulaData = [
     { storhet: "temperatur", bStorhet: "T", enhet: "kelvin", bEnhet: "K", level: 5 },
     { storhet: "värmeenergi", bStorhet: "Q", enhet: "joule", bEnhet: "J", level: 5 },
     { storhet: "specifik värmekapacitet", bStorhet: "c", enhet: "joule/(kilogramkelvin)", bEnhet: "J/(kgK)", level: 5 },
-    { storhet: "värmekapacitet", bStorhet: "C", enhet: "joule/kilogram", bEnhet: "J/kg", level: 5 },
+    { storhet: "värmekapacitet", bStorhet: "C", enhet: "joule/kelvin", bEnhet: "J/K", level: 5 },
     { storhet: "specifik smältentalpi", bStorhet: "c_s", enhet: "joule/kilogram", bEnhet: "J/kg", level: 5 },
     { storhet: "specifik ångbildningsentalpi", bStorhet: "c_å", enhet: "joule/kilogram", bEnhet: "J/kg", level: 5 },
     { storhet: "laddning", bStorhet: "Q", enhet: "coulomb", bEnhet: "C", level: 6 },
